@@ -1,0 +1,64 @@
+/* Importação da fonte */
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Sans:opsz,wght@8..144,900&display=swap");
+
+/* Reset básico + fonte global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Sans", sans-serif;
+}
+
+/* =========================
+   DIV 1
+   ========================= */
+#div1 {
+    padding: 20px;
+}
+
+#div1 p {
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* =========================
+   DIV 2
+   ========================= */
+#div2 {
+    background-color: blue;
+    width: 100vw;
+    height: 50vh;
+}
+
+/* Input dentro da div2 */
+#div2 input {
+    background-color: red;
+}
+
+/* Placeholder do input */
+#div2 input::placeholder {
+    color: white;
+}
+
+/* =========================
+   PARÁGRAFO
+   ========================= */
+#paragrafo {
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+    line-height: 100px;
+    word-spacing: 20px;
+    letter-spacing: 5px;
+}
+
+/* =========================
+   LINK
+   ========================= */
+#anchor {
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+}
+
